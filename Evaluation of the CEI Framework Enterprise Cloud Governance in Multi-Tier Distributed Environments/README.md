@@ -24,7 +24,6 @@ This version has been audited for:
 |------|-------------|
 | `paper3.pdf` | Camera-ready PDF (21 pages, LNCS, 3 figures, 4 tables) |
 | `paper3.tex` | LaTeX source |
-| `paper3_pre_revision.tex` | Initial submission for diff |
 | `llncs.cls`, `splncs04.bst` | Springer LNCS class/style |
 | `azure_calibrated_simulation.py` | Table 1 / Figure 3 counterfactual |
 | `workload_prediction_lstm.py` | Table 2 LSTM forecaster |

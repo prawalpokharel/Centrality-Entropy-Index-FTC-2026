@@ -27,7 +27,6 @@ This version has been audited for:
 |------|-------------|
 | `paper1.pdf` | Camera-ready PDF (25 pages, LNCS, 10 tables, 4 propositions) |
 | `paper1.tex` | LaTeX source |
-| `paper1_pre_revision.tex` | Initial submission for diff reference |
 | `llncs.cls`, `splncs04.bst` | Springer LNCS class and style files |
 | `cei_reference.py` | Reference CEI scoring implementation |
 | `rl_baseline_nc3.py` | PPO baseline for NC3 domain (Appendix D) |

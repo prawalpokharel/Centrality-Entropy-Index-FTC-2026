@@ -22,9 +22,9 @@ with adaptive weights `(α, β, γ)` updated by projected gradient descent on a 
 
 ```
 .
-├── defense-infrastructure/        # Strategic Communications, Cloud Resilience and Interceptor Engagement Using CEI (FTC 2026)
-├── sensor-networks/               # Acoustic Positioning and Biometric Sensor Fusion Using CEI (FTC 2026)
-├── enterprise-cloud-governance/   # Evaluation of the CEI Framework Enterprise Cloud Governance in Multi-Tier Distributed Environments (FTC 2026)
+├── Strategic Communications, Cloud Resilience and Interceptor Engagement Using CEI/
+├── Acoustic Positioning and Biometric Sensor Fusion Using CEI/
+├── Evaluation of the CEI Framework Enterprise Cloud Governance in Multi-Tier Distributed Environments/
 └── README.md                      # this file
 ```
 
@@ -32,9 +32,9 @@ Each folder contains the camera-ready PDF, LaTeX source, reproducibility code, a
 
 | Folder | Paper | Domains Evaluated |
 |--------|-------|-------------------|
-| `defense-infrastructure/` | Strategic Communications, Cloud Resilience and Interceptor Engagement Using CEI | NC3 strategic communications, cloud failover under kinetic attack, multi-salvo missile defense |
-| `sensor-networks/` | Acoustic Positioning and Biometric Sensor Fusion Using CEI | Underwater acoustic positioning (12-node Thorp model), multi-modal biometric sensor fusion (24-node) |
-| `enterprise-cloud-governance/` | Evaluation of the CEI Framework Enterprise Cloud Governance in Multi-Tier Distributed Environments | Production Azure deployment (90-day), calibrated counterfactual vs PPO/Lagrangian-PPO, mega-scale validation at N=100k |
+| `Strategic Communications, Cloud Resilience and Interceptor Engagement Using CEI/` | Strategic Communications, Cloud Resilience and Interceptor Engagement Using CEI | NC3 strategic communications, cloud failover under kinetic attack, multi-salvo missile defense |
+| `Acoustic Positioning and Biometric Sensor Fusion Using CEI/` | Acoustic Positioning and Biometric Sensor Fusion Using CEI | Underwater acoustic positioning (12-node Thorp model), multi-modal biometric sensor fusion (24-node) |
+| `Evaluation of the CEI Framework Enterprise Cloud Governance in Multi-Tier Distributed Environments/` | Evaluation of the CEI Framework Enterprise Cloud Governance in Multi-Tier Distributed Environments | Production Azure deployment (90-day; aggregate statistics only, telemetry not public), calibrated counterfactual vs PPO/Lagrangian-PPO, mega-scale validation at N=100k |
 
 ---
 
@@ -54,8 +54,8 @@ Software stack: Python 3.12, NumPy 2.x, SciPy 1.11+, NetworkX 3.6+, PyTorch 2.x 
 
 ```bash
 # Clone the repo
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/prawalpokharel/Centrality-Entropy-Index-FTC-2026.git
+cd Centrality-Entropy-Index-FTC-2026
 
 # Set up a Python environment
 python3 -m venv venv
@@ -75,7 +75,7 @@ For LaTeX papers, install a TeX distribution:
 ### Strategic Communications, Cloud Resilience and Interceptor Engagement Using CEI
 
 ```bash
-cd defense-infrastructure
+cd "Strategic Communications, Cloud Resilience and Interceptor Engagement Using CEI"
 
 # Compile the camera-ready PDF
 pdflatex paper.tex
@@ -99,7 +99,7 @@ python3 telemetry_degradation_nc3.py
 ### Acoustic Positioning and Biometric Sensor Fusion Using CEI
 
 ```bash
-cd sensor-networks
+cd "Acoustic Positioning and Biometric Sensor Fusion Using CEI"
 
 # Regenerate the camera-ready PDF (ReportLab build)
 python3 build_paper.py
@@ -122,7 +122,7 @@ python3 bellhop_validation.py
 ### Evaluation of the CEI Framework Enterprise Cloud Governance in Multi-Tier Distributed Environments
 
 ```bash
-cd enterprise-cloud-governance
+cd "Evaluation of the CEI Framework Enterprise Cloud Governance in Multi-Tier Distributed Environments"
 
 # Compile the camera-ready PDF
 pdflatex paper.tex
@@ -212,7 +212,7 @@ The CEI framework is protected under **USPTO non-provisional patent application 
 
 ### Production Platform
 
-A production deployment of the CEI framework is operational at **[cloudoptimizer.app](https://cloudoptimizer.app)** — a full-stack SaaS platform implementing the twelve architectural modules described in the patent specification. The platform serves as the operational reference implementation against which the academic simulations in this repository are calibrated.
+A prototype of the CEI framework runs at **[cloudoptimizer.app](https://cloudoptimizer.app)** ([source](https://github.com/prawalpokharel/CEI-Cloud-Governance-Framework)). It implements the twelve architectural modules described in the patent specification and runs them on bundled scenario datasets. Live cloud topology discovery is not implemented yet; the provider connectors return mock topologies.
 
 ### Author
 
@@ -232,4 +232,3 @@ Source code in this repository is released under the MIT License. The paper PDFs
 
 This work builds on decades of foundational research in graph centrality (Brandes; Freeman; Page, Brin et al.), information theory (Shannon), constrained optimization (Boyd & Vandenberghe; Bertsekas), and large-scale cluster management (Burns, Verma, et al. — Borg / Omega / Kubernetes). The defense-domain analysis aligns with three active U.S. Department of Defense mandates: the Joint All-Domain Command and Control (JADC2) Implementation Plan, the zero trust architecture initiative, and the 2023 DoD Data, Analytics, and AI Adoption Strategy.
 
-The cloud-domain analysis is informed by the March 2026 Iranian drone strikes on Amazon Web Services data centers in the UAE and Bahrain, which exposed governance gaps in standard cloud disaster recovery and motivated the AWS Health Dashboard calibration in the defense infrastructure paper.

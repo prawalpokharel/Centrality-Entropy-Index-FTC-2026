@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Centrality-Entropy Index (CEI): code for the FTC 2026 papers"
+type: software
+authors:
+  - family-names: Pokharel
+    given-names: Prawal
+    orcid: https://orcid.org/0009-0009-6997-6160
+repository-code: https://github.com/prawalpokharel/Centrality-Entropy-Index-FTC-2026
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Evaluation of the CEI Framework: Enterprise Cloud Governance in Multi-Tier Distributed Environments"
+  authors:
+    - family-names: Pokharel
+      given-names: Prawal
+      orcid: https://orcid.org/0009-0009-6997-6160
+  conference:
+    name: "Future Technologies Conference (FTC)"
+  year: 2026

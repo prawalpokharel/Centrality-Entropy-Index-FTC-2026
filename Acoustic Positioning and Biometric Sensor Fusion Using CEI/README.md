@@ -23,8 +23,6 @@ This version has been audited for:
 |------|-------------|
 | `paper2.pdf` | Camera-ready PDF (25 pages, LNCS/LNNS) |
 | `build_paper2.py` | ReportLab build script |
-| `paper2_pre_revision2.pdf` | v9 baseline (pre-Prop4/5/5.5) for diff |
-| `build_paper2_pre_revision2.py` | v9 build script for diff |
 | `paper2_mega_scale_experiment.py` | Section 5.5 / Table 4a code |
 | `paper2_mega_scale_results.json` | Real measured scaling data |
 | `rl_baseline_underwater_fixed.py` | PPO baseline (Section 6.3) |
